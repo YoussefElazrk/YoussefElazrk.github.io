@@ -3,75 +3,228 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Youssef Elazrk, .NET backend developer</title>
-<meta name="description" content="Youssef Elazrk builds web applications with C# and ASP.NET Core. Bookipedia, a gym management system, and a C# library project, with links to the code.">
-<meta name="theme-color" content="#fcfbf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1112" media="(prefers-color-scheme: dark)">
+<title>Youssef Elazrk — .NET backend developer</title>
+<meta name="description" content="Youssef Elazrk builds web applications with C# and ASP.NET Core. Bookipedia, a gym management system and a C# library project, with the code on GitHub.">
+<meta name="theme-color" content="#140f2e">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Youssef Elazrk, .NET backend developer">
+<meta property="og:title" content="Youssef Elazrk — .NET backend developer">
 <meta property="og:description" content="C# and ASP.NET Core: an online bookstore with a REST API and tests, a gym management system, and a console library project.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-<main class="wrap">
+<a class="skip" href="#work">Skip to work</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-  <header class="intro">
-    <h1>Youssef Elazrk</h1>
-    <p class="role">.NET backend developer</p>
-    <p class="lede">I build web applications with C# and ASP.NET Core: layered code, EF Core for the data, a REST API next to the pages, and tests that run on every push. I am in my third year of computer science at Sadat City University, looking for a backend role before I graduate.</p>
-    <nav class="links" aria-label="Elsewhere">
-      <a href="https://github.com/YoussefElazrk">GitHub</a>
-      <a href="https://www.linkedin.com/in/youssefelazrk">LinkedIn</a>
-      <a class="cv" href="assets/Youssef-Elazrk-CV.pdf" download>Download CV <span aria-hidden="true">&darr;</span></a>
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Youssef Elazrk, top of page">
+      <span class="mark" aria-hidden="true">YE</span>
+      <span class="brand-text"><strong>Youssef Elazrk</strong><small>.NET backend developer</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about" data-spy="about">About</a>
+      <a href="#work" data-spy="work">Work</a>
+      <a href="#stack" data-spy="stack">Stack</a>
+      <a href="#contact" data-spy="contact">Contact</a>
     </nav>
-  </header>
+    <div class="nav-cta">
+      <span class="status"><i aria-hidden="true"></i>Open to a backend role</span>
+      <a class="btn btn-grad btn-sm" href="assets/Youssef-Elazrk-CV.pdf" download>Download CV <span aria-hidden="true">&darr;</span></a>
+    </div>
+  </div>
+</header>
 
-  <section aria-labelledby="projects">
-    <h2 id="projects">Projects</h2>
+<main id="top">
 
-    <article class="project">
-      <h3><a href="https://github.com/YoussefElazrk/bookipedia-dotnet">Bookipedia</a></h3>
-      <p>An online bookstore in ASP.NET Core MVC: a searchable catalogue, Identity accounts, a wishlist, a cart with server-side quantity rules, and a checkout that writes the order and its lines in one transaction, with a versioned REST API and xUnit tests that run in CI on every push.</p>
-      <p class="stack">ASP.NET Core MVC &middot; EF Core &middot; SQLite &middot; Identity &middot; REST API &middot; xUnit &middot; GitHub Actions</p>
-    </article>
+  <section class="hero">
+    <div class="blobs" aria-hidden="true">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="blob b3"></span>
+      <span class="grid-lines"></span>
+    </div>
 
-    <article class="project">
-      <h3><a href="https://github.com/YoussefElazrk/MVCGymProject">Gym Management System</a></h3>
-      <p>A gym back office in ASP.NET Core MVC: members with their health records, trainers, sessions with capacity, membership plans, bookings and attendance, and a dashboard that puts the state of the gym on one page.</p>
-      <p class="stack">ASP.NET Core MVC &middot; EF Core &middot; SQL Server &middot; repository and unit of work &middot; AutoMapper &middot; Identity</p>
-    </article>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="pill" data-rise><i aria-hidden="true"></i>Open to a backend role</p>
+        <h1 data-rise>Youssef<br><span class="grad">Elazrk</span></h1>
+        <p class="hero-lede" data-rise>I build web applications with C# and ASP.NET Core: layered code, EF Core for the data, a REST API next to the pages, and tests that run on every push.</p>
+        <div class="hero-actions" data-rise>
+          <a class="btn btn-grad" href="#work">See the work <span aria-hidden="true">&darr;</span></a>
+          <a class="btn btn-line" href="https://github.com/YoussefElazrk" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
 
-    <article class="project">
-      <h3><a href="https://github.com/YoussefElazrk/library-system">Library System</a></h3>
-      <p>A console library in C# that I am building by hand as I work through the language: books, members, borrowing with a three-book limit, and reports that take a predicate.</p>
-      <p class="stack">C# &middot; .NET &middot; OOP</p>
-    </article>
+      <aside class="spec" data-rise aria-label="Quick facts">
+        <div class="spec-head"><span class="spec-title">profile</span><span class="spec-dot" aria-hidden="true"></span></div>
+        <dl class="spec-rows">
+          <div><dt>role</dt><dd>.NET backend developer</dd></div>
+          <div><dt>focus</dt><dd>Backend &mdash; C# / ASP.NET Core</dd></div>
+          <div><dt>studying</dt><dd>Computer science, 3rd year</dd></div>
+          <div><dt>where</dt><dd>Menoufia, Egypt</dd></div>
+          <div><dt>status</dt><dd class="ok">Looking for a backend role</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="wrap hero-foot">
+      <span>MENOUFIA, EG &mdash; 2026</span>
+      <span class="scroll-cue">SCROLL <span class="line" aria-hidden="true"></span></span>
+    </div>
   </section>
 
-  <section aria-labelledby="stack">
-    <h2 id="stack">Stack</h2>
-    <div class="grid">
-      <div>
-        <h3>Comfortable with</h3>
-        <p>C#, OOP, .NET, EF Core, SQL Server, Git and GitHub</p>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>C#</span><b>&#9670;</b><span>ASP.NET Core MVC</span><b>&#9670;</b><span>EF Core</span><b>&#9670;</b><span>SQL Server</span><b>&#9670;</b><span>REST APIs</span><b>&#9670;</b><span>Razor</span><b>&#9670;</b><span>Identity</span><b>&#9670;</b><span>xUnit</span><b>&#9670;</b><span>GitHub Actions</span><b>&#9670;</b><span>SQLite</span><b>&#9670;</b><span>OpenAPI</span><b>&#9670;</b><span>OOP</span><b>&#9670;</b>
+      <span>C#</span><b>&#9670;</b><span>ASP.NET Core MVC</span><b>&#9670;</b><span>EF Core</span><b>&#9670;</b><span>SQL Server</span><b>&#9670;</b><span>REST APIs</span><b>&#9670;</b><span>Razor</span><b>&#9670;</b><span>Identity</span><b>&#9670;</b><span>xUnit</span><b>&#9670;</b><span>GitHub Actions</span><b>&#9670;</b><span>SQLite</span><b>&#9670;</b><span>OpenAPI</span><b>&#9670;</b><span>OOP</span><b>&#9670;</b>
+    </div>
+  </div>
+
+  <section class="band band-lav" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="chip" data-rise>01 &mdash; About</p>
+        <h2 data-rise>A little <span class="mark-hl">about</span> me</h2>
+        <p class="sec-note" data-rise>Third-year computer science student in Menoufia, building backend projects in public and looking for a role before I graduate.</p>
       </div>
-      <div>
-        <h3>Working in</h3>
-        <p>ASP.NET Core MVC and Razor, ASP.NET Core Identity, REST APIs with OpenAPI, xUnit, GitHub Actions, SQLite</p>
+
+      <div class="about-grid">
+        <p class="pull" data-rise>&ldquo;I build web applications with C# and ASP.NET Core.&rdquo;</p>
+        <div class="about-body" data-rise>
+          <p>Layered code, EF Core for the data, a REST API next to the pages, and tests that run on every push. I would rather get the shape of a domain right than add another feature on top of a messy one.</p>
+          <p>I am in my third year of computer science at Sadat City University, looking for a backend role before I graduate.</p>
+          <a class="link-sweep" href="https://github.com/YoussefElazrk" target="_blank" rel="noopener">Everything is on GitHub <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+
+      <ul class="facts" data-rise>
+        <li style="--c:#6c4cff"><span class="fig">3</span><span class="cap">projects on GitHub</span></li>
+        <li style="--c:#ff4d7d"><span class="fig">C#</span><span class="cap">the language I work in</span></li>
+        <li style="--c:#16a37b"><span class="fig">3rd&nbsp;yr</span><span class="cap">computer science, Sadat City University</span></li>
+        <li style="--c:#d98b00"><span class="fig">EG</span><span class="cap">Menoufia, Egypt</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band band-white" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="chip chip-dark" data-rise>02 &mdash; Work &middot; 3</p>
+        <h2 data-rise>Selected <span class="mark-hl mark-hl-pink">work</span></h2>
+        <p class="sec-note" data-rise>Projects I have built while learning the stack. Each one has its source on GitHub.</p>
+      </div>
+
+      <article class="proj proj-feature" style="--c1:#6c4cff;--c2:#ff4d7d" data-rise>
+        <div class="proj-top">
+          <span class="proj-idx">01</span>
+          <span class="proj-repo">github.com/3mrNasser/Medi-Care-Clinic-Management-Project-R5</span>
+          <span class="proj-arrow" aria-hidden="true">&#8599;</span>
+        </div>
+        <div class="proj-body">
+          <p class="proj-meta">ASP.NET Core MVC &middot; EF Core &middot; SQL Server &middot; N-Tier</p>
+          <h3><a href="https://github.com/3mrNasser/Medi-Care-Clinic-Management-Project-R5" target="_blank" rel="noopener">Vitala</a></h3>
+          <p class="proj-desc">Vitala is a clinic management and appointment system built with four teammates in the DEPI full-stack .NET track, where I owned the core backend and the medical modules: the three-layer solution, its entities and DbContext, the first migration, the generic repository and unit of work.</p>
+          <p class="proj-desc">On top of that I built doctor search, working hours, booking with conflict handling, the appointment lifecycle from pending through confirmed, rejected, completed or no-show, medical records and printable prescriptions. Two fixes I can walk through: SQL Server rejected the model for multiple cascade paths, so only the appointment row cascades, and the lists eager-load their patient and doctor rows in one query instead of re-querying per row.</p>
+          <ul class="tags">
+            <li>ASP.NET Core MVC</li><li>EF Core</li><li>SQL Server</li><li>Generic Repository &amp; Unit of Work</li><li>Identity</li><li>xUnit</li>
+          </ul>
+          <a class="proj-link" href="https://github.com/3mrNasser/Medi-Care-Clinic-Management-Project-R5" target="_blank" rel="noopener">View code <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </article>
+
+      <div class="proj-grid">
+        <article class="proj" style="--c1:#16d6a4;--c2:#22b8ff" data-rise>
+          <div class="proj-top">
+            <span class="proj-idx">02</span>
+            <span class="proj-repo">MVCGymProject</span>
+            <span class="proj-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+          <div class="proj-body">
+            <p class="proj-meta">ASP.NET Core MVC &middot; SQL Server &middot; EF Core</p>
+            <h3><a href="https://github.com/YoussefElazrk/MVCGymProject" target="_blank" rel="noopener">Gym Management System</a></h3>
+            <p class="proj-desc">A gym back office in ASP.NET Core MVC: members with their health records, trainers, sessions with capacity, membership plans, bookings and attendance, and a dashboard that puts the state of the gym on one page.</p>
+            <ul class="tags"><li>ASP.NET Core MVC</li><li>EF Core</li><li>SQL Server</li><li>Repository &amp; Unit of Work</li><li>AutoMapper</li><li>Identity</li></ul>
+            <a class="proj-link" href="https://github.com/YoussefElazrk/MVCGymProject" target="_blank" rel="noopener">View code <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
+
+        <article class="proj" style="--c1:#ffb020;--c2:#ff4d7d" data-rise>
+          <div class="proj-top">
+            <span class="proj-idx">03</span>
+            <span class="proj-repo">bookipedia-dotnet</span>
+            <span class="proj-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+          <div class="proj-body">
+            <p class="proj-meta">ASP.NET Core MVC &middot; REST API &middot; xUnit &middot; CI</p>
+            <h3><a href="https://github.com/YoussefElazrk/bookipedia-dotnet" target="_blank" rel="noopener">Bookipedia</a></h3>
+            <p class="proj-desc">An online bookstore in ASP.NET Core MVC: a searchable catalogue, Identity accounts, a wishlist, a cart with server-side quantity rules, and a checkout that writes the order and its lines in one transaction, with a versioned REST API and xUnit tests that run in CI on every push.</p>
+            <ul class="tags"><li>ASP.NET Core MVC</li><li>EF Core</li><li>SQLite</li><li>Identity</li><li>REST API</li><li>xUnit</li><li>GitHub Actions</li></ul>
+            <a class="proj-link" href="https://github.com/YoussefElazrk/bookipedia-dotnet" target="_blank" rel="noopener">View code <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <footer>
-    <p>Youssef Elazrk, Menoufia, Egypt</p>
-    <p class="footer-links">
-      <a href="https://github.com/YoussefElazrk">GitHub</a>
-      <a href="https://www.linkedin.com/in/youssefelazrk">LinkedIn</a>
-      <a href="assets/Youssef-Elazrk-CV.pdf" download>CV</a>
-    </p>
+  <section class="band band-plum" id="stack">
+    <div class="ring" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="chip" data-rise>03 &mdash; Stack</p>
+        <h2 data-rise>What I <span class="grad">build</span> with</h2>
+        <p class="sec-note" data-rise>Two honest columns: what I reach for without looking it up, and what I am still working in.</p>
+      </div>
+
+      <div class="stack-grid">
+        <article class="stack-card" style="--c:#6c4cff" data-rise>
+          <p class="stack-label">Comfortable with</p>
+          <h3>Backend &amp; data</h3>
+          <p>C#, OOP, .NET, EF Core, SQL Server, Git and GitHub. The parts I write without stopping to check the docs.</p>
+          <ul class="tags tags-colour">
+            <li>C#</li><li>OOP</li><li>.NET</li><li>EF Core</li><li>SQL Server</li><li>Git</li>
+          </ul>
+        </article>
+        <article class="stack-card" style="--c:#16d6a4" data-rise>
+          <p class="stack-label">Working in</p>
+          <h3>Web &amp; delivery</h3>
+          <p>ASP.NET Core MVC and Razor, ASP.NET Core Identity, REST APIs with OpenAPI, xUnit, GitHub Actions and SQLite.</p>
+          <ul class="tags tags-colour">
+            <li>ASP.NET Core MVC</li><li>Razor</li><li>Identity</li><li>REST APIs</li><li>OpenAPI</li><li>xUnit</li><li>GitHub Actions</li><li>SQLite</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-grad" id="contact">
+    <div class="wrap">
+      <div class="contact-card" data-rise>
+        <p class="chip chip-dark">Contact</p>
+        <h2 class="contact-head">Let&rsquo;s <span class="mark-hl">talk</span>.</h2>
+        <p class="contact-lede">I am looking for a backend role where I can keep building with C# and ASP.NET Core. If you have something, the code is on GitHub and the CV is one click away.</p>
+        <div class="contact-links">
+          <a class="btn btn-grad" href="https://github.com/YoussefElazrk" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn btn-line-dark" href="https://www.linkedin.com/in/youssefelazrk" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn btn-line-dark" href="assets/Youssef-Elazrk-CV.pdf" download>Download CV <span aria-hidden="true">&darr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <span>Youssef Elazrk &mdash; .NET backend developer</span>
+      <span>Menoufia, Egypt</span>
+      <span>&copy; <span id="year">2026</span></span>
+      <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
+    </div>
   </footer>
 
 </main>
+<script src="assets/main.js" defer></script>
 </body>
 </html>
