@@ -28,7 +28,8 @@
   --wrap: 76rem;
   --gutter: clamp(1.25rem, 4.5vw, 3.25rem);
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --grad: linear-gradient(100deg, #8b6cff, #ff5f86 48%, #ffc14d 92%);
+  /* Brighter ramp than the section colours: every stop keeps a strong contrast on the dark bands. */
+  --grad: linear-gradient(100deg, #cbb8ff, #ffa3bd 46%, #ffd08a 92%);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -159,11 +160,27 @@ a { color: inherit; }
   line-height: 0.88; letter-spacing: -0.038em;
   margin-top: 1.4rem;
 }
+/* Gradient words. The solid colour is the baseline style, so the word is always a
+   bright, deliberate highlight even when the clipped gradient does not paint (forced
+   colours, a flattened colour profile, a compositing fallback). The gradient is added
+   only where the browser actually supports clipping it to the text. */
 .grad {
-  background: var(--grad);
-  background-size: 220% 100%;
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-  animation: hues 14s ease-in-out infinite alternate;
+  color: #ffb3c7;
+  -webkit-text-fill-color: #ffb3c7;
+  background: none;
+}
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .grad {
+    background-image: var(--grad);
+    background-size: 220% 100%;
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    animation: hues 14s ease-in-out infinite alternate;
+  }
+}
+@media (forced-colors: active) {
+  .grad { background-image: none; color: CanvasText; -webkit-text-fill-color: CanvasText; animation: none; }
 }
 @keyframes hues { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
 .hero-lede { margin-top: 1.7rem; max-width: 33ch; font-size: clamp(1rem, 1.4vw, 1.1rem); line-height: 1.62; color: #c6c0ea; }
@@ -199,7 +216,7 @@ a { color: inherit; }
 .ticker { background: linear-gradient(90deg, #5b3ce0, #a53b9c 52%, #d6336c); color: #fff; padding-block: 0.8rem; overflow: hidden; }
 .ticker-track { display: flex; align-items: center; gap: 1.1rem; width: max-content; white-space: nowrap; animation: slide 40s linear infinite; font-family: var(--display); font-weight: 500; font-size: 0.95rem; letter-spacing: -0.01em; }
 .ticker-track b { font-size: 0.5rem; opacity: 0.65; }
-.ticker:hover .ticker-track { animation-play-state: paused; }
+.ticker:hover .ticker-track, .ticker:focus-within .ticker-track { animation-play-state: paused; }
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* ---------- bands ---------- */
@@ -234,12 +251,15 @@ h2 {
   content: "";
   position: absolute;
   inset: 0.09em -0.03em 0.06em -0.03em;
-  background: linear-gradient(118deg, #7c5cff, #ff5f86);
+  /* The solid colour is the bar; the gradient is painted over it. White text keeps a
+     readable bar even where the gradient image is dropped, instead of white on white. */
+  background-color: #a53b9c;
+  background-image: linear-gradient(118deg, #7c5cff, #ff5f86);
   border-radius: 5px;
   transform: rotate(-1.1deg);
   z-index: -1;
 }
-.mark-hl-pink::before { background: linear-gradient(118deg, #ff5f86, #ff9d4d); }
+.mark-hl-pink::before { background-color: #cf4a3f; background-image: linear-gradient(118deg, #ec2f63, #c4661a); }
 .band-plum .mark-hl { color: #fff; }
 .sec-note { max-width: 30ch; font-size: 0.9375rem; line-height: 1.6; color: var(--ink-soft); }
 .band-plum .sec-note { color: #a79ee0; }
@@ -382,6 +402,10 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js [data-rise] { opacity: 1; transform: none; transition: none; }
-  .blob, .ring, .ticker-track, .grad, .scroll-cue .line { animation: none !important; }
+  .blob, .ring, .grad, .scroll-cue .line { animation: none !important; }
+  /* The tech strip is the page's signature element and the owner wants it moving on
+     every device, so it keeps scrolling here too. Only the pace changes: calmer, but
+     still visibly moving. It is decorative and aria-hidden, and it pauses on hover. */
+  .ticker-track { animation: slide 60s linear infinite !important; }
   * { transition-duration: 0.01ms !important; }
 }
