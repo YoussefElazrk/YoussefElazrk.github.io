@@ -98,13 +98,26 @@ a { color: inherit; }
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), background 0.3s, color 0.3s, border-color 0.3s;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-grad { background: linear-gradient(100deg, #5b3ce0, #d6336c 70%); color: #fff; box-shadow: 0 14px 30px -16px rgba(214, 51, 108, 0.9); }
-.btn-grad:hover { box-shadow: 0 20px 38px -16px rgba(139, 108, 255, 0.95); }
+/* The smudge on the left of every gradient button had two causes: the 1px transparent
+   border was painted in the gradient's last stop, which put a hard crimson sliver along
+   the violet side, and the glow was offset 14px down, so it pooled past the corners
+   unevenly. The border is gone and the padding takes the pixel back, so size, shape and
+   text position are unchanged, and the resting glow is gone too. What is left is a crisp
+   edge on both sides; the lift on hover is the only motion left. */
+.btn-grad {
+  background: linear-gradient(100deg, #5b3ce0, #d6336c 70%);
+  color: #fff;
+  border-width: 0;
+  padding: calc(0.85rem + 1px) calc(1.35rem + 1px);
+  box-shadow: none;
+}
+.btn-grad:hover { box-shadow: 0 0 14px -6px rgba(139, 108, 255, 0.55); }
 .btn-line { border-color: rgba(255, 255, 255, 0.28); color: #fff; }
 .btn-line:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.55); }
 .btn-line-dark { border-color: rgba(18, 16, 42, 0.2); color: var(--ink); }
 .btn-line-dark:hover { background: rgba(18, 16, 42, 0.05); border-color: rgba(18, 16, 42, 0.45); }
 .btn-sm { padding: 0.55rem 1rem; font-size: 0.8rem; }
+.btn-grad.btn-sm { padding: calc(0.55rem + 1px) calc(1rem + 1px); }
 
 /* ---------- hero ---------- */
 .hero {
